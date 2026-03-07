@@ -5,5 +5,5 @@ import vue from '@vitejs/plugin-vue' // Standard Vite plugin for Vue
 export default defineConfig({
   plugins: [vue()],
   // Replace 'se2-lab6-wellness' with your actual GitHub repository name
-  base: '/se2-lab6-wellness/' 
+  base: '/SE-LAB6-frontend/' 
 })
